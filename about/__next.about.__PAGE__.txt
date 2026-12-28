@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/430u3z7pnqswt.js"
+3:"/_next/static/chunks/0xtmtpk12ulyu.js"
+4:"/_next/static/chunks/0-w1gs6ta97t3.js"
+5:"/_next/static/chunks/4217d7mv2i_-p.js"
+6:"/_next/static/chunks/2_hlfrbzp56jp.js"
+7:I[94504,["$2","$3","$4","$5","$6"],"default"]
+8:I[7484,["$2","$3","$4","$5","$6"],"default"]
+9:I[24425,["$2","$3","$4","$5","$6"],"default"]
+a:I[39756,["$2","$3","$4","$5","$6"],"default"]
+b:I[37457,["$2","$3","$4","$5","$6"],"default"]
+12:"/_next/static/chunks/14qkr3fxzr5gg.js"
+13:I[22016,["$2","$3","$4","$5","$6","$12"],""]
+14:I[30625,["$2","$3","$4","$5","$6","$12"],"DenLogo"]
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3","$4","$5","$6"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2","$3","$4","$5","$6"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/_next/static/chunks/0n1aedffnljho.css","style"]
+:HL["/_next/static/chunks/0_s1sxjp2qwvj.css","style"]
+:HL["/_next/static/chunks/3_1i110nph9m8.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto w-full max-w-3xl px-4 pb-16 pt-8 sm:px-8 sm:pt-10","children":[["$","div",null,{"className":"flex pb-12 font-den-mono text-[11px] uppercase","children":["$","$L13",null,{"href":"/","className":"transition-colors hover:text-den-accent-soft","children":"← Live from the den"}]}],["$","$L14",null,{"playing":false}],["$","div",null,{"className":"mx-auto mt-14 max-w-xl space-y-6 font-[family-name:var(--font-den-wide)] text-[0.875rem] leading-loose sm:text-[0.9375rem]","children":[["$","p",null,{"children":"just another local internet radio station."}],["$","p",null,{"children":"this was born out of the opium den in San Diego as a place for friends to play music for eachother. I hope the live & more long-form nature of this encourages more creativity and intention in sharing music."}],["$","p",null,{"children":"This will never be for profit and will not have ads or any of that crap. Reach out if you wanna collaborate in any capacity!"}]]}],["$","p",null,{"className":"mt-16 text-center font-den-mono text-[11px] uppercase leading-loose text-den-muted","children":["Maintained by"," ",["$","a",null,{"href":"https://tyler-schwenk.com","className":"underline decoration-den-accent underline-offset-2 transition-colors hover:text-den-accent-soft","children":"Tyler Schwenk"}],["$","br",null,{}],["$","a",null,{"href":"mailto:tylerschwenk1@yahoo.com","className":"underline decoration-den-accent underline-offset-2 transition-colors hover:text-den-accent-soft","children":"tylerschwenk1@yahoo.com"}],["$","br",null,{}],["$","$L13",null,{"href":"/rules","className":"transition-colors hover:text-den-accent-soft","children":"House rules"}]," / ","$L15"]}]]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$d"}}]]
+e:[["children",{"s":"about","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0n1aedffnljho.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0_s1sxjp2qwvj.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3_1i110nph9m8.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/430u3z7pnqswt.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0xtmtpk12ulyu.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0-w1gs6ta97t3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/4217d7mv2i_-p.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/2_hlfrbzp56jp.js","async":true}]],["$","html",null,{"lang":"en","className":"scroll-smooth","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"_ACI6q_variable lVm0jq_variable antialiased","children":[["$","$L7",null,{"pathPrefix":"/opium-den/live"}],["$","$L8",null,{"children":["$","div",null,{"className":"den-hifi overflow-x-clip min-h-[calc(100dvh-var(--den-bar-clearance,0px))] bg-den-bg text-den-ink","children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"About | Opium Den"}],["$","meta","1",{"name":"description","content":"Just another local internet radio station, born out of the Opium Den in San Diego"}],["$","meta","2",{"name":"application-name","content":"Opium Den"}],["$","link","3",{"rel":"author","href":"https://tyler-schwenk.com"}],["$","meta","4",{"name":"author","content":"Tyler Schwenk"}],["$","link","5",{"rel":"canonical","href":"https://opiumden.live/about"}],["$","meta","6",{"property":"og:title","content":"About"}],["$","meta","7",{"property":"og:description","content":"Just another local internet radio station, born out of the Opium Den in San Diego"}],["$","meta","8",{"property":"og:url","content":"https://opiumden.live/about"}],["$","meta","9",{"property":"og:site_name","content":"Opium Den"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://opiumden.live/images/og/den.jpg"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"the Opium Den's green hi-fi display"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"About"}],["$","meta","18",{"name":"twitter:description","content":"Just another local internet radio station, born out of the Opium Den in San Diego"}],["$","meta","19",{"name":"twitter:image","content":"https://opiumden.live/images/og/den.jpg"}],["$","link","20",{"rel":"icon","href":"/images/favicon/icon.png"}],["$","link","21",{"rel":"apple-touch-icon","href":"/images/favicon/apple-touch-icon.png"}],"$L1e"]}]}],null]}],"$L1f"]}],"p":"$@20","v":null,"s":"$d"}},"a":"$@21","u":"$@22","b":"77nV7941fhaQHqyQhthEA"}
+23:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+25:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+15:["$","$L13",null,{"href":"/privacy","className":"transition-colors hover:text-den-accent-soft","children":"Privacy"}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/14qkr3fxzr5gg.js","async":true}]
+17:["$","$L23",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+1e:["$","$L25","22",{}]
+1f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+24:null
+22:true
+d:C
+21:0
+f:"$undefined"
+c:"$undefined"
+20:"$undefined"
+18:"$undefined"
